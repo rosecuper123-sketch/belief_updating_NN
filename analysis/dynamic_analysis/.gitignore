@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+# Generated scientific data are external to this lightweight source snapshot.
+source/formal_run_001/analysis/dynamic_analysis/outputs/
+source/formal_run_001/outputs/
+source/formal_run_001/analysis/counterfactoral_lr/outputs/
+*.npz
+*.pt
+*.pth
+*.joblib
+*.rds

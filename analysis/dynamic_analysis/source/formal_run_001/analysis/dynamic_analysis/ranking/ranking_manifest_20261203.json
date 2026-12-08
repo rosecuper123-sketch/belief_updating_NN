@@ -1,0 +1,35 @@
+{
+  "version": "strong_score_20261203",
+  "date": "2026-12-03",
+  "table": "network_ranking_20261203.csv",
+  "table_sha256": "b908ccb37b112c977d6bcd8f7dc1185029bc11a9f5108dab93e943baa1a44a0a",
+  "source_files": [
+    {
+      "path": "D:\\科研项目\\dynamic lr in belief updating\\belief_update_rnn\\formal_run_001\\analysis\\dynamic_analysis\\outputs\\score_heterogeneity_20261203\\rankings.csv",
+      "sha256": "2f947459d549c0d4728a06b6e50ee1c2b8b87aeec3ca36d26fb58d690c17a85b"
+    },
+    {
+      "path": "D:\\科研项目\\dynamic lr in belief updating\\belief_update_rnn\\formal_run_001\\analysis\\dynamic_analysis\\outputs\\score_heterogeneity_20261203\\network_scores.csv",
+      "sha256": "173f73bbf79b58334b876bab23f6e165de52c3100a8b205353796dc59a27defb"
+    }
+  ],
+  "score_definition": "Equal-weight mean of mac1A and mac1B mean episode final net rewards, each summing all 120 feedback rewards. Initial 100 tokens excluded.",
+  "protocol": "conflict_only",
+  "reference_episodes": [
+    0,
+    139
+  ],
+  "evaluation_episodes": [
+    140,
+    199
+  ],
+  "coding": "R01-R30 follow evaluation score descending; equal scores ordered by seed ascending only for unique identifiers. Numeric evaluation_rank retains average ranks for ties. Codes are frozen to this version, not permanent network identity. Join by seed or network_id.",
+  "confidence_intervals": "Pointwise 95 percent paired episode bootstrap percentile intervals, 5000 resamples; not simultaneous intervals.",
+  "grouping": "Unassigned; no inferential high/low group established. Evaluation set has already been inspected; future group confirmation requires independent data.",
+  "validation": {
+    "rows": 30,
+    "unique_seeds": true,
+    "unique_codes": true,
+    "source_score_match": true
+  }
+}

@@ -1,0 +1,10 @@
+# Validated environment; Python 3.12.13
+numpy==2.5.1
+scipy==1.18.0
+pandas==3.0.5
+torch==2.13.0
+scikit-learn==1.9.0
+matplotlib==3.11.1
+PyYAML==6.0.3
+threadpoolctl==3.6.0
+joblib==1.5.3
