@@ -1,0 +1,2 @@
+﻿rhat_threshold,n_included,included_draws,n_full_clean,n_with_crossover,all_crossover_status_same,first_directions,all_first_directions_same,min_first_crossover_trial,max_first_crossover_trial
+1.05,6,20261010;20261011;20261012;20261014;20261016;20261018,1,1,False,pos_to_neg,True,117.91564705515854,117.91564705515854

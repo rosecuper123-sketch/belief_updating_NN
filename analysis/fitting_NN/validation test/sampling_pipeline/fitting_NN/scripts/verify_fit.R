@@ -1,0 +1,10 @@
+args <- commandArgs(trailingOnly = TRUE)
+fit_file <- normalizePath(args[[1]], mustWork = TRUE)
+rlib <- Sys.getenv("M31_R_LIB", "")
+.libPaths(c(rlib, .libPaths()))
+suppressPackageStartupMessages({library(cmdstanr); library(posterior)})
+fit <- readRDS(fit_file)
+x <- posterior::as_draws_matrix(fit$draws("lp__"))
+if (nrow(x) != 8000 || any(!is.finite(x))) stop("fit verification failed")
+cat("fit object is self-contained and readable:", fit_file, "\n")
+

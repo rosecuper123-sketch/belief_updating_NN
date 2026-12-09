@@ -1,0 +1,15 @@
+{
+  "note": "Frozen before adding the isolated mac2B/M3 extra-ten analysis.",
+  "external_original_zip": {
+    "path": "server_packages/belief_rnn_sampling_stability_windows.zip",
+    "sha256": "6891266492ec02cd1d53dc258c1b047a1944b91c681f5c7254093803a6e6cea0"
+  },
+  "package_files": {
+    "config/analysis_config.json": "7c2dee648f463bdef9c170fd92fa989836c9f86987b83d37ef4aaa1488a8d424",
+    "manifests/draw_20261002.csv": "60d6883527f367148f563a07f0ff8674e173ea30f4f9755b17b4cfc65eb415bd",
+    "manifests/draw_20261003.csv": "eea2f43b2a1fac5b68b5e204a129229bfb1813c150975333a3f802b34c60bf4b",
+    "manifests/draw_20261004.csv": "e4e62965be7c874eeb590dddcd257e669f137f8cea12fcea2b8af6b6f2e9ef33",
+    "server/06_audit_results.ps1": "06836d116432ab622e3fa9aabe1d69958dc4f496e43e19c676be6961a5c2ca4f",
+    "fitting_NN/scripts/audit_stability_results.py": "1cc89fcdb32c41eb316b04f2a112dce937e0cc016a40d18d5cc9319df091374e"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-09",
+  "status": "passed",
+  "source_files_verified": 102,
+  "rhat_pass": 6,
+  "total_draws": 10,
+  "eligible_fit_pairs": 15,
+  "primary_parameter_comparisons": 60,
+  "within_one_pooled_sd": 43,
+  "crossover_draws": 1,
+  "boundary_and_missing_checks": "passed",
+  "posterior_refit": false,
+  "python_tests_run": false
+}

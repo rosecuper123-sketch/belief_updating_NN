@@ -1,0 +1,21 @@
+{
+  "draws": [20261002, 20261003, 20261004],
+  "groups": ["mac1A", "mac1B", "mac2A", "mac2B"],
+  "models": ["M1", "M2", "M3"],
+  "arm": "h16_b200",
+  "protocol": "conflict_only",
+  "stan_seed": 13283435,
+  "chains": 4,
+  "warmup": 2000,
+  "sampling": 2000,
+  "threads_per_chain": 1,
+  "max_concurrent_fits": 2,
+  "reserve_logical_cores": 2,
+  "default_adapt_delta": 0.95,
+  "mac2b_m3_adapt_delta": 0.99,
+  "max_treedepth": 14,
+  "cmdstan_version": "2.38.0",
+  "minimum_free_disk_gb": 25,
+  "minimum_recommended_ram_gb": 32
+}
+

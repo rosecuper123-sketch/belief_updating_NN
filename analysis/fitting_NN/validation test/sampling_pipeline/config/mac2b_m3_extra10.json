@@ -1,0 +1,45 @@
+{
+  "analysis_id": "mac2b_m3_extra10",
+  "draws": [
+    20261010,
+    20261011,
+    20261012,
+    20261013,
+    20261014,
+    20261015,
+    20261016,
+    20261017,
+    20261018,
+    20261019
+  ],
+  "group": "mac2B",
+  "model": "M3",
+  "arm": "h16_b200",
+  "protocol": "conflict_only",
+  "stan_seed": 13283435,
+  "chains": 4,
+  "warmup": 2000,
+  "sampling": 2000,
+  "threads_per_chain": 3,
+  "max_concurrent_fits": 4,
+  "reserve_logical_cores": 4,
+  "adapt_delta": 0.99,
+  "max_treedepth": 14,
+  "cmdstan_version": "2.38.0",
+  "results_subdir": "mac2b_m3_extra10",
+  "runtime_subdir": "mac2b_m3_extra10",
+  "manifest_algorithm": "numpy_default_rng_original_four_group_consumption_order",
+  "manifest_groups_in_order": ["mac1A", "mac1B", "mac2A", "mac2B"],
+  "clean_gate": {
+    "max_rhat": 1.05,
+    "min_bulk_ess": 400,
+    "max_divergences": 0,
+    "max_treedepth_hits": 0
+  },
+  "strict_explanatory_gate": {
+    "max_rhat": 1.01,
+    "min_bulk_ess": 400,
+    "min_tail_ess": 400,
+    "min_ebfmi": 0.3
+  }
+}

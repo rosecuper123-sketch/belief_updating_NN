@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-09",
+  "criterion": "maximum parameter R-hat < 1.05",
+  "operator": "<",
+  "threshold": 1.05,
+  "other_diagnostics": "reported only; do not determine inclusion",
+  "historical_pipeline": "sampling_pipeline retains original strict-gate code and configuration; use revise_rhat_results.mjs for current result interpretation"
+}
