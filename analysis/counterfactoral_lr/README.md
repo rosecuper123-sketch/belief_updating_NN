@@ -35,3 +35,11 @@ $PY = ".\.venv\Scripts\python.exe"
 程序生成 `actor_pbet_lr_episode.csv`、按 seed 和 trial 聚合的 CSV、时间窗摘要、分母敏感性表、诊断表、图像和运行报告。当前目录提供的汇总文件可在 `outputs/result/metrics/` 查看。诊断包括自然 outcome 分支对已保存下一状态的重放误差、actor 概率与 `trials.csv` 的一致性，以及两分支增益的代数核对。
 
 2026-11-09 的独立稳健性复查见 [报告](outputs/robustness_20261109/ROBUSTNESS_REPORT.md)和[复现命令](outputs/robustness_20261109/REPRODUCE.md)。复查保存了原结果缺少的逐 episode 表、全部 episode 对照、seed 层面的 bootstrap 与留一分析，以及按 pbet 区间的诊断。
+
+## 2026-12-09 轻量结果发布
+
+`outputs/result/metrics/actor_pbet_lr_*.csv`提供主分析seed×trial明细、群体时序、时间窗、分母敏感性和诊断。`outputs/robustness_20261109/`提供bootstrap/留一/分母和pbet区间核查，以及all_episodes下完整200 episodes的seed×trial对照摘要。主分析是末尾60 episodes；保留网络为统计单位。
+
+原始heldout逐episode CSV约250 MB、all_episodes逐episode CSV约831 MB未放入此次轻量结果提交。主目录与heldout复核的四张表逐字节一致，因此不重复上传heldout副本；时间窗表的约1e-12数值差见既有稳健性报告。完整原始行为、hidden state与checkpoint仍需单独归档，轻量表不能替代逐状态重算。
+
+全episode对照明细保存为 all_episodes/metrics/actor_pbet_lr_seed_trial.csv.gz（无损gzip，解压后与原CSV字节一致）；可用pandas.read_csv直接读取，或解压得到CSV。清单同时记录上传文件和原CSV的SHA256。

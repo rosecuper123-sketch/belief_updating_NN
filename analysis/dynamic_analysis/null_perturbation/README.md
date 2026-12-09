@@ -1,4 +1,4 @@
-> 本GitHub目录仅含代码。下文提到的 `results/` 表图是原研究的历史输出，本次未上传；按所列输入运行后生成。
+> 2026-12-09：已补齐 `results/` 下对应版本的 CSV 结果与必要 JSON 来源记录；未上传图像、完整后验抽样及大型状态缓存。文件清单见 [发布清单](../../result_file_manifest.csv)。
 
 # 3．证据方向在投注logit零空间中的扰动
 
@@ -26,4 +26,4 @@ python null_perturbation/run.py summarize_large_dose
 
 ## 时序展示
 
-`plot_timecourses.py`读取已有每网络`causal_trial_curves.csv`，只整理旧候选方向的±.5/±1剂量δD，不重新进行扰动。`results/timecourses/`保存小型均值表、图和120份来源哈希；每网络/时点至少10条有效episode，再等权平均网络，另画有效网络数量。不平滑、不插值、不做新的显著性推断。此曲线是扰动导致的D变化，不是D本身或反转时点。提供原输入后可用`python null_perturbation/plot_timecourses.py --input <原population_followup目录>`重画。
+`plot_timecourses.py`读取已有每网络`causal_trial_curves.csv`，只整理旧候选方向的±.5/±1剂量δD，不重新进行扰动。`results/timecourses/`保存小型均值表和120份来源哈希；每网络/时点至少10条有效episode，再等权平均网络，另画有效网络数量。不平滑、不插值、不做新的显著性推断。此曲线是扰动导致的D变化，不是D本身或反转时点。提供原输入后可用`python null_perturbation/plot_timecourses.py --input <原population_followup目录>`重画。

@@ -56,3 +56,9 @@ $COPY_RUNS = ".\review_batch"
 | `figures/` | 对应训练、行为、先验与反转图像 |
 
 `choice_probability` 是 actor 的投注概率，`action` 是据此采样的选择。opening window 为试次 1–5，late window 为试次 101–120；真实概率为 0.5 时，crossing 指标按脚本定义可为空。decoder 读出的是 hidden state 中可线性提取的环境概率信息，解释范围见 [核心代码](belief_decoder.py)。
+
+## 2026-12-09 数据发布范围
+
+此次仅发布投注和反转结果：`metrics/formal_behavior_conflict_only_h16_b200.csv`、`metrics/reversal_metrics_h16.csv`（均120个网络×条件记录）。另提供 `metrics/formal_behavior_seed_trial.csv`：30网络×4条件×120试次，共14,400行，对每个网络/条件/试次的完整200个episode计算pbet均值、样本标准差(ddof=1)、action均值和outcome均值。该表的network_seed是训练网络标识；原始trials.csv中的seed是测试随机种子，不应混用。无平滑、筛选或插值。来源文件的SHA256及聚合定义见 `metrics/trial_aggregation_provenance.json`。
+
+这些是轻量结果，不替代完整逐episode行为及隐状态归档。训练摘要、先验响应与belief decoder专门结果未纳入本次上传；旧说明中的生成流程仍保留。

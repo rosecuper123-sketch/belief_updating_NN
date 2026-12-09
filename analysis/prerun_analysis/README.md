@@ -27,3 +27,9 @@ $PY = ".\.venv\Scripts\python.exe"
 从随附 checkpoint 重跑时，先在独立目录复制 `arms/`；此后所有命令均传入同一个 `--output-root`。训练曲线直接读取训练历史；冻结测试生成 `frozen_tests/` 后，投注概率图和单轮先验分析才能读取逐试次文件；正交测试直接读取 h16_b200 与 h32_b200 的 checkpoint。完整命令见[绘图与正交测试说明](../../scripts/plotting/README.md)。正交网格每个 cell 独立启动一轮 120 个反馈试次；同一真实概率下的不同 cue 使用匹配的 outcome 序列。
 
 新生成的指标、PNG/PDF 图和原始数据分别位于 `<output-root>/metrics/`、`<output-root>/figures/`、`<output-root>/frozen_tests/` 或 `<output-root>/diagnostics/`。请使用全新输出目录，以保留项目中提供的结果。
+
+## 2026-12-09 数据发布范围
+
+本次提供 `metrics/orthogonal_*.csv` 六张表，总计约2.30 MiB。轨迹表包含6个预测试网络（h16/h32各3个seed）、9×9条件、120试次，共58,320行；每个网络/条件/试次的pbet是跨episode平均值。它不是逐episode原始记录，也不是正式30网络的测试。
+
+当前本地项目未找到正交网格原始cell文件；脚本默认50 episodes不能替代历史运行记录。checkpoint和生成程序存在，重跑结果应标记为重新生成。训练摘要、单独先验响应与其他预测试结果不在本次发布范围。

@@ -68,3 +68,11 @@ foreach ($g in $GROUPS) {
 ## 重新抽样
 
 如需从 `outputs/runs/frozen_tests/` 另选 episode，使用 `data/extract_m3_subjects.py --runs ..\..\outputs\runs --out-dir <新目录> --sampling-seed <种子>`，并保存新生成的 manifest。新抽样应使用独立的数据、拟合和结果目录；主分析的固定输入见本目录现有文件。
+
+## 2026-12-09 轻量结果发布
+
+`metrics/`提供12个模型×条件的拟合诊断、LOO/WAIC及配对比较，M3关键参数、四组固定输入长表、抽样清单和来源记录；`fits/*_final/`仅提供参数后验摘要及诊断CSV，不含RDS或完整MCMC draws。M3参数摘要包含全部30个网络×120试次的lr_pos_time/lr_neg_time及其他生成量，可按variable中的[trial,subject]关联抽样清单。缺失诊断和非有限值原样保留。
+
+`lr_sequence_*`先对每个网络/试次求后验均值，再跨网络汇总；其中median/q25/q75描述网络间差异，**不是后验可信区间**。`parameter_summary.csv`中的q5/q95才是对应变量的后验5%和95%分位数；逐点摘要不能重建联合后验、任意差值区间或完整模型比较。
+
+主分析mac2B采用经收敛筛选的替代抽样20261003及adapt_delta=.99，其他三组使用20260930；此选择限制保留。模型比较中的Pareto-k/Inf和可靠性标志不能因采样收敛而忽略。抽样稳健性当前标准及历史严格判据见 [验证包](validation%20test/README.md)，不得把两套判据混用。此次未重新拟合、重算LOO或修改任何原结果数值。

@@ -1,0 +1,487 @@
+{
+  "sources": [
+    {
+      "path": "seed_20260804/mac1A/causal_trial_curves.csv",
+      "sha256": "1ffce67f67663e8f7085e8ea205d7cbb6d960d7b67d8699f0f481fdcdd40a40e"
+    },
+    {
+      "path": "seed_20260804/mac1B/causal_trial_curves.csv",
+      "sha256": "ee3bc49df01e22e53aa4479b98befbe57457cd935b9b2cf1f03216728347ab6b"
+    },
+    {
+      "path": "seed_20260804/mac2A/causal_trial_curves.csv",
+      "sha256": "db67b7788f826eb0d1298964b8a79e562e230b619dc533eb9b51d9b8125c8ab4"
+    },
+    {
+      "path": "seed_20260804/mac2B/causal_trial_curves.csv",
+      "sha256": "c12cdbe7d6f02c0f4eb75f1d8e91a85d857e436361382600bc8eea2b5ff99476"
+    },
+    {
+      "path": "seed_20260805/mac1A/causal_trial_curves.csv",
+      "sha256": "4d00fdd1568c9c6bd8ab6ff78f79234e1b8a5650a8e780b6272344b4f10a72b3"
+    },
+    {
+      "path": "seed_20260805/mac1B/causal_trial_curves.csv",
+      "sha256": "856ef0c2be72109f21bbbf984096aca7f60522c4bc216d92414838742ae985f8"
+    },
+    {
+      "path": "seed_20260805/mac2A/causal_trial_curves.csv",
+      "sha256": "e1ccbcacda3fa59a26d1ed5d994103a18e496fec1c762c70eb00b143a4c12af9"
+    },
+    {
+      "path": "seed_20260805/mac2B/causal_trial_curves.csv",
+      "sha256": "81c5d99792656af1b87eead616cf495f090d1037d9253e2fc65fae933eda75dc"
+    },
+    {
+      "path": "seed_20260806/mac1A/causal_trial_curves.csv",
+      "sha256": "0bcc2051a1190c55fa85d917e188daf7c8e4baf1670ee8a3f20dd9542b654e4a"
+    },
+    {
+      "path": "seed_20260806/mac1B/causal_trial_curves.csv",
+      "sha256": "050b7ed3e825e1fc686ea1d7872593792d33a26b1a479f1246623882ff67fa60"
+    },
+    {
+      "path": "seed_20260806/mac2A/causal_trial_curves.csv",
+      "sha256": "31628f15ef9db21702b30de16c8f2787260564d1f3fda0feb825a9472d4510d1"
+    },
+    {
+      "path": "seed_20260806/mac2B/causal_trial_curves.csv",
+      "sha256": "797316b8ff115f99009003a073ddd4d5e5ca3da0de0b6508f13eb2304c8bf01d"
+    },
+    {
+      "path": "seed_20260807/mac1A/causal_trial_curves.csv",
+      "sha256": "96b4986b6f67940604962387deb689f3ce4f959dc83ef00e50b2412fc284992c"
+    },
+    {
+      "path": "seed_20260807/mac1B/causal_trial_curves.csv",
+      "sha256": "f0663649c04e0cce14dfcba64613c943454cc4a17eb14baf530f547183a2d787"
+    },
+    {
+      "path": "seed_20260807/mac2A/causal_trial_curves.csv",
+      "sha256": "8148c682955c5ead3498cbf691929ccf1e94c0f20478abc31ec47ec51059eb9b"
+    },
+    {
+      "path": "seed_20260807/mac2B/causal_trial_curves.csv",
+      "sha256": "0d03f112b32062b76dc1403bb64941f823a1db1d173ec5ec31f2995eefe84835"
+    },
+    {
+      "path": "seed_20260808/mac1A/causal_trial_curves.csv",
+      "sha256": "be6feb4428d5465533800ca4df6f3f31041ce59116df92241cc325e02a5e91d6"
+    },
+    {
+      "path": "seed_20260808/mac1B/causal_trial_curves.csv",
+      "sha256": "25044f89e5cf4fefac926b698820c686a42ff9b74a0cd9d6a7b117c7f013c8fc"
+    },
+    {
+      "path": "seed_20260808/mac2A/causal_trial_curves.csv",
+      "sha256": "c0d2dbe34bc5c5345ea07255f902479c0d49b10a9e776d5ddd12af5576b33903"
+    },
+    {
+      "path": "seed_20260808/mac2B/causal_trial_curves.csv",
+      "sha256": "98b495b365d996b3af468b5c85e9676ebeb979cabbe9592ad7fbf14d36cfaf26"
+    },
+    {
+      "path": "seed_20260809/mac1A/causal_trial_curves.csv",
+      "sha256": "8f7bf192e4d637e3bf040924bdc0ba3f9270fdb90017799e5712225f28c651f8"
+    },
+    {
+      "path": "seed_20260809/mac1B/causal_trial_curves.csv",
+      "sha256": "0e55a9f6910c6658730d2df57957eec3f705c86671e238504b028a340f971f06"
+    },
+    {
+      "path": "seed_20260809/mac2A/causal_trial_curves.csv",
+      "sha256": "0f2dbf28fab840a19487963d48a63372db1951cc6e076460c4b5f51906887705"
+    },
+    {
+      "path": "seed_20260809/mac2B/causal_trial_curves.csv",
+      "sha256": "926fdbe1e6167adc254cb86e5a2f1a1d221fc3b32f62e970d20868d258208ecf"
+    },
+    {
+      "path": "seed_20260810/mac1A/causal_trial_curves.csv",
+      "sha256": "68db2a765639c33c2d18c425c8631e9a7dc1d8e1292f382a6ca6c3b8cf9d936e"
+    },
+    {
+      "path": "seed_20260810/mac1B/causal_trial_curves.csv",
+      "sha256": "84bc5574680b636e1de8ccc14bac930a4cf1c22b4bfbbbf260b3a4c92de5e462"
+    },
+    {
+      "path": "seed_20260810/mac2A/causal_trial_curves.csv",
+      "sha256": "bce94c7de5abf89234aa2a66ac10bd0f9d13bd3fa46ea4e8efeb3191b3314ead"
+    },
+    {
+      "path": "seed_20260810/mac2B/causal_trial_curves.csv",
+      "sha256": "d34bc89e1fbbc3f5ede2b076e6c646b1f77b02f0eb2287ad214f9fa2bc7471e4"
+    },
+    {
+      "path": "seed_20260811/mac1A/causal_trial_curves.csv",
+      "sha256": "51bc42785be45c4fc0b5ec13097019e33c6039c8b0c4f84baee8b9beb4b66ef0"
+    },
+    {
+      "path": "seed_20260811/mac1B/causal_trial_curves.csv",
+      "sha256": "cbb0be6ede4e331112adcbb5d93833b9e9c10ded8ba39064fef32073aca6aa06"
+    },
+    {
+      "path": "seed_20260811/mac2A/causal_trial_curves.csv",
+      "sha256": "fbea727ff1ef48eb38ab919d773f8eee950e0a8781d3b0d16cc17fe8ca71d5f1"
+    },
+    {
+      "path": "seed_20260811/mac2B/causal_trial_curves.csv",
+      "sha256": "89df305c5aacad22e7411cf6de97c935fa60c2559215db630fc935ba0612a364"
+    },
+    {
+      "path": "seed_20260812/mac1A/causal_trial_curves.csv",
+      "sha256": "c031ff4583e1759f14ceeb5e7046f49558883796b8b22159762ca6eb597bec14"
+    },
+    {
+      "path": "seed_20260812/mac1B/causal_trial_curves.csv",
+      "sha256": "acac3702883442ec8fff2264346d51c384e5310781589d8bce0e77a8fea1516a"
+    },
+    {
+      "path": "seed_20260812/mac2A/causal_trial_curves.csv",
+      "sha256": "eb04f3b32ecefd9d058bfaa7ad358b0fba970d14361f30c96ca0a904671da97f"
+    },
+    {
+      "path": "seed_20260812/mac2B/causal_trial_curves.csv",
+      "sha256": "73316655eba602487f23f70c0a2ae536fbf93e445842ef98bc0a206e017aa170"
+    },
+    {
+      "path": "seed_20260813/mac1A/causal_trial_curves.csv",
+      "sha256": "638d342fb84e0a6478cd1bc8d8ac7ab378c1c792031305829a5e664d8300a09a"
+    },
+    {
+      "path": "seed_20260813/mac1B/causal_trial_curves.csv",
+      "sha256": "27693ee778fa287c35fee5774a5b5c96d44eae875fe3d7b6ec57e26fbd306ee7"
+    },
+    {
+      "path": "seed_20260813/mac2A/causal_trial_curves.csv",
+      "sha256": "273248539133e87897500f0d1f42d2aa76fb525044be62e9a40828a584ba203e"
+    },
+    {
+      "path": "seed_20260813/mac2B/causal_trial_curves.csv",
+      "sha256": "852b26e133615b024b96043a7102f52558cfb7b3b0bf04c45e37f54aa82c32b3"
+    },
+    {
+      "path": "seed_20260814/mac1A/causal_trial_curves.csv",
+      "sha256": "a9da5ef9fb8ce8d73d5b9bec3a0ab9faf0b40e222dc3389ed1e1d4564b0dae2c"
+    },
+    {
+      "path": "seed_20260814/mac1B/causal_trial_curves.csv",
+      "sha256": "c8a1c3c14950d735c4f0966dbf02df9d955e640f9d2e8bb674d7173cd21c084c"
+    },
+    {
+      "path": "seed_20260814/mac2A/causal_trial_curves.csv",
+      "sha256": "8877f6fdc98284cb0b7656548a099f8237e89057dae89fcea4dfd2561c5f3b0c"
+    },
+    {
+      "path": "seed_20260814/mac2B/causal_trial_curves.csv",
+      "sha256": "3146bb95359cabd0b9376e6245a082644d62596af7ebd9a8a64321f9853a82c4"
+    },
+    {
+      "path": "seed_20260815/mac1A/causal_trial_curves.csv",
+      "sha256": "1eec1b0834e921e8ea2853a781234c2bc3b80c43b4b5ded035d48a51dd68eee3"
+    },
+    {
+      "path": "seed_20260815/mac1B/causal_trial_curves.csv",
+      "sha256": "1207ada516595dac01bea415b40ee2d424ddaf9ffca472016d3283ba850e35b4"
+    },
+    {
+      "path": "seed_20260815/mac2A/causal_trial_curves.csv",
+      "sha256": "3e0fdf830b460506c9573ccc3ef7564f007d589cb1e8a51f7f96131f3275bc4f"
+    },
+    {
+      "path": "seed_20260815/mac2B/causal_trial_curves.csv",
+      "sha256": "ace19f26768c6b70d1c411323abf159516bb2567cbe30778091495169bbdc26c"
+    },
+    {
+      "path": "seed_20260816/mac1A/causal_trial_curves.csv",
+      "sha256": "ebcdf355583f59f1d665c74f73332729cbd659b25efd6d39c46c1b64c0fbaab2"
+    },
+    {
+      "path": "seed_20260816/mac1B/causal_trial_curves.csv",
+      "sha256": "80cf34ce7f5a26983df29a130ba1c0d70639988d8b67cad4088d2d5f9f91af65"
+    },
+    {
+      "path": "seed_20260816/mac2A/causal_trial_curves.csv",
+      "sha256": "c485dffb7626cfda1a40c2345dfb90765c278ce3acc233393662cdddbd0f4fc2"
+    },
+    {
+      "path": "seed_20260816/mac2B/causal_trial_curves.csv",
+      "sha256": "2c686eca21afdeac1cdd1bccf186c6282719fa8249cddbf91c8a8aa4ccca12f1"
+    },
+    {
+      "path": "seed_20260817/mac1A/causal_trial_curves.csv",
+      "sha256": "92fd3b4451bc672a10cc457637a3aa8f86ba501dff6fbfafdb31a2a6ff02aeb2"
+    },
+    {
+      "path": "seed_20260817/mac1B/causal_trial_curves.csv",
+      "sha256": "222a86b8546ddd76ab359b665693979faeca71661d1af72ec3ffa91c0db3ee50"
+    },
+    {
+      "path": "seed_20260817/mac2A/causal_trial_curves.csv",
+      "sha256": "0e73753afa10257365593a822b58821cc7730e16b9c5b919bd25aab4158c59a3"
+    },
+    {
+      "path": "seed_20260817/mac2B/causal_trial_curves.csv",
+      "sha256": "fc424aac3ea80ccf1b80e1dd6c9c79ba4f5db7500c6b8b4d2d6ae18acd12292a"
+    },
+    {
+      "path": "seed_20260818/mac1A/causal_trial_curves.csv",
+      "sha256": "825d37554022909c9e591490c75c9a4b1462d02b00d5b5b4383e97490a154199"
+    },
+    {
+      "path": "seed_20260818/mac1B/causal_trial_curves.csv",
+      "sha256": "cea9fb56a403f99029050a2ea5b82f3b2219e95415d3d6eda15a73ba4cc7ae76"
+    },
+    {
+      "path": "seed_20260818/mac2A/causal_trial_curves.csv",
+      "sha256": "eeb6e8b5d26728874e41fb1ff58d0d3b9e81c0f1394694a9aa23e85feec91d68"
+    },
+    {
+      "path": "seed_20260818/mac2B/causal_trial_curves.csv",
+      "sha256": "95f212db02c39d13feae5febc1aa8d0314f29e6751615e9ba7935a54bf398a7d"
+    },
+    {
+      "path": "seed_20260819/mac1A/causal_trial_curves.csv",
+      "sha256": "44c8416c9018a74a04b141d128ceb48db5e1abc263a7b8cd2c6f2a2a08a6770a"
+    },
+    {
+      "path": "seed_20260819/mac1B/causal_trial_curves.csv",
+      "sha256": "4901b4e6f122cb740ff6c5ee82549ac53185033f5f1da664df64d988fc667791"
+    },
+    {
+      "path": "seed_20260819/mac2A/causal_trial_curves.csv",
+      "sha256": "0dd54ada858e5e325ea6e728d7cff91fc8f9b822ec086ff4c20dc5154d217003"
+    },
+    {
+      "path": "seed_20260819/mac2B/causal_trial_curves.csv",
+      "sha256": "5c3c13685d3c45ebc81b6ee7a3abef28e103ce2ae49a8da03193efe6598e4978"
+    },
+    {
+      "path": "seed_20260820/mac1A/causal_trial_curves.csv",
+      "sha256": "fcc5d4284055fa1da78ad25d96dffb7557a0eed89a767dff6bd575698e9c8704"
+    },
+    {
+      "path": "seed_20260820/mac1B/causal_trial_curves.csv",
+      "sha256": "4cf2bb29ef48d9d4689de36fb5a65ef2b547ed47cfc4ebf0968a98f078ea2b07"
+    },
+    {
+      "path": "seed_20260820/mac2A/causal_trial_curves.csv",
+      "sha256": "cd64c7140f85f88de233bcfac0d50949fb32aa29cfbdb2b1ae36c0275f4833b1"
+    },
+    {
+      "path": "seed_20260820/mac2B/causal_trial_curves.csv",
+      "sha256": "3d81f15a3bfc3338b235f226a8d596c21ec53615ff81c94c0e787cd650d56235"
+    },
+    {
+      "path": "seed_20260821/mac1A/causal_trial_curves.csv",
+      "sha256": "6f546c504bee1f291bb14b62b6359ebd16809cfeda8189471b3294ccf65dde32"
+    },
+    {
+      "path": "seed_20260821/mac1B/causal_trial_curves.csv",
+      "sha256": "8d466f8dcb27255fd97a1fdb704babd01784d72d1aa37b575b6922a65b1c3aa9"
+    },
+    {
+      "path": "seed_20260821/mac2A/causal_trial_curves.csv",
+      "sha256": "9bace6feec6b08c0e50b5e18b14e40001b0fb6b89201068dd966cd9913d8b16b"
+    },
+    {
+      "path": "seed_20260821/mac2B/causal_trial_curves.csv",
+      "sha256": "64eaf0dad9071fa70bec2a98226ca49bc7793d9a1eeba5f1c89f838e1bd73503"
+    },
+    {
+      "path": "seed_20260822/mac1A/causal_trial_curves.csv",
+      "sha256": "e7b87836a86fd9690e59a64b2ad41b044f015a9b52e8ef82825b216a28e13c65"
+    },
+    {
+      "path": "seed_20260822/mac1B/causal_trial_curves.csv",
+      "sha256": "448e2f850f6569a94d70c2e9a046be3e1a4bc153e78b7886a52374934521b233"
+    },
+    {
+      "path": "seed_20260822/mac2A/causal_trial_curves.csv",
+      "sha256": "4030145134f8ee0ed4447d7250ab8edd3991063100a61a10913865743400b493"
+    },
+    {
+      "path": "seed_20260822/mac2B/causal_trial_curves.csv",
+      "sha256": "d36a5f5bd959e01efb10f00212ef013784d6ba492f33ee623c12523b8d9819c4"
+    },
+    {
+      "path": "seed_20260823/mac1A/causal_trial_curves.csv",
+      "sha256": "88c20065afa009a8fdfe33cbf947c835797d4b5fdfce9694f4469067bf234c51"
+    },
+    {
+      "path": "seed_20260823/mac1B/causal_trial_curves.csv",
+      "sha256": "cd0ddcd711d547567741fe05162dba86d3c97121c6c1b7021daea7fce6114478"
+    },
+    {
+      "path": "seed_20260823/mac2A/causal_trial_curves.csv",
+      "sha256": "96ab7872f55ccafebc4c6e32587dec64fb8fdbe7cdeb4f6d41eb6afaac7975b4"
+    },
+    {
+      "path": "seed_20260823/mac2B/causal_trial_curves.csv",
+      "sha256": "f50885c1a02adbcdf157e39c6782c13420fbf691bcacaac3f3c4f0bc94ec277e"
+    },
+    {
+      "path": "seed_20260824/mac1A/causal_trial_curves.csv",
+      "sha256": "b051f8fce504aa77aa346c069a90ed118805bf191b2edaff68131a9711e4e911"
+    },
+    {
+      "path": "seed_20260824/mac1B/causal_trial_curves.csv",
+      "sha256": "dcd6dbbaded56a88870318c87d3882536ca246c3dc0c8cfdf58af1afeb6b85c1"
+    },
+    {
+      "path": "seed_20260824/mac2A/causal_trial_curves.csv",
+      "sha256": "dbad496c20fb0686c84cc15bd1aadb359a00f36b736dba6de77cb3c7f03c3e4d"
+    },
+    {
+      "path": "seed_20260824/mac2B/causal_trial_curves.csv",
+      "sha256": "17715f0e876ca984b6df117aa6ae83c844292bfc107862ad653ccb1b9350a9ff"
+    },
+    {
+      "path": "seed_20260825/mac1A/causal_trial_curves.csv",
+      "sha256": "59ab74ec2c06b4b8081c37933a51d78cf63ee9583b00bb5985cdcea5b3e9bf6a"
+    },
+    {
+      "path": "seed_20260825/mac1B/causal_trial_curves.csv",
+      "sha256": "a8d5de39bfce69291bbab4eece4022b15f8e8bcaf05efdafd0a9b14fb42d0c3f"
+    },
+    {
+      "path": "seed_20260825/mac2A/causal_trial_curves.csv",
+      "sha256": "a70aba8bdde12549462cc4c18c6b5ea32b7fe23811819b9b5b1eb0ed92263589"
+    },
+    {
+      "path": "seed_20260825/mac2B/causal_trial_curves.csv",
+      "sha256": "c08f05fb8b9e36583dc3cda337385a63128036bc047e651d840b28e9c7eb50cb"
+    },
+    {
+      "path": "seed_20260826/mac1A/causal_trial_curves.csv",
+      "sha256": "2eaacfc92d33f2bc8d76bfe11d5b0ae4923d8b8ac7d67ffb5dba0de64a33a897"
+    },
+    {
+      "path": "seed_20260826/mac1B/causal_trial_curves.csv",
+      "sha256": "e9e37dd231bdc7411d4db28577d2811dff12aec8ddf2249c28add06c6d70e81b"
+    },
+    {
+      "path": "seed_20260826/mac2A/causal_trial_curves.csv",
+      "sha256": "37aa347204430ac5f2178d6d48a0d140011f91df80ee1c6ea267980ee6e3da1c"
+    },
+    {
+      "path": "seed_20260826/mac2B/causal_trial_curves.csv",
+      "sha256": "3cf3cf3bcaa8a2cd5e247707c87f7cb8ee749c4e3a546784e1101fd8b516dad6"
+    },
+    {
+      "path": "seed_20260827/mac1A/causal_trial_curves.csv",
+      "sha256": "fae6a996ecd53c6e6b4cff492ccf5a1926ba46da92511d1b7706f9d122e82698"
+    },
+    {
+      "path": "seed_20260827/mac1B/causal_trial_curves.csv",
+      "sha256": "53f0987e63ed586ce19bdaa718d58ed7da6cfb19bfd06c8cd48b41103466f2bf"
+    },
+    {
+      "path": "seed_20260827/mac2A/causal_trial_curves.csv",
+      "sha256": "a885c08148ff93cf401b4178ec68dd1d4d22852b45b4fd08c035dae658c5c267"
+    },
+    {
+      "path": "seed_20260827/mac2B/causal_trial_curves.csv",
+      "sha256": "cff5e67349f6d3c78e363b6a343d029ee71a39c8a17309df27f485f2e7bbe251"
+    },
+    {
+      "path": "seed_20260828/mac1A/causal_trial_curves.csv",
+      "sha256": "e7105144df2db3f1c05b40fd2176a48dc73fced5990202adcaf0e253e4d1ba07"
+    },
+    {
+      "path": "seed_20260828/mac1B/causal_trial_curves.csv",
+      "sha256": "53dae5a415c24d6adabf2471b72d2671108a2322a37f1de67e48f341e502e088"
+    },
+    {
+      "path": "seed_20260828/mac2A/causal_trial_curves.csv",
+      "sha256": "74fe0c89264e4c5767e7677f86e6969fb6e95763e531cf388a8916e92902e458"
+    },
+    {
+      "path": "seed_20260828/mac2B/causal_trial_curves.csv",
+      "sha256": "e7e297e741977ff41d64fd7b2d5d7903dafb3312a7bfe898f5634d4a2491e4c8"
+    },
+    {
+      "path": "seed_20260829/mac1A/causal_trial_curves.csv",
+      "sha256": "6414b1c4a6cf86448b20aa7f20d606b1ab02030bf3f1c8b1c670da13277dcbdd"
+    },
+    {
+      "path": "seed_20260829/mac1B/causal_trial_curves.csv",
+      "sha256": "5fd32dd75624d87323d91555511e492b1b0af3129a9a3d19a792cee015c85957"
+    },
+    {
+      "path": "seed_20260829/mac2A/causal_trial_curves.csv",
+      "sha256": "8ab2757ed017fdb09eabeff6f639b070e2caa003e1f22d98aa566516de00e9ea"
+    },
+    {
+      "path": "seed_20260829/mac2B/causal_trial_curves.csv",
+      "sha256": "0b84c4b92095e9669553154a722c82adf877b9e43df286611d9131b472a7d6dd"
+    },
+    {
+      "path": "seed_20260830/mac1A/causal_trial_curves.csv",
+      "sha256": "faa9abcf33df1c87472992357531588cffd04efd8b8ad8a397c71365029e5f80"
+    },
+    {
+      "path": "seed_20260830/mac1B/causal_trial_curves.csv",
+      "sha256": "e92f4b6c56e526e68323f5f786c675474f473eeedab2ed6c9df61bd77470a560"
+    },
+    {
+      "path": "seed_20260830/mac2A/causal_trial_curves.csv",
+      "sha256": "5e7f870e84e336e8c722c6b9117e8fd8d9a3530a92d65e3281dce236ad354e1e"
+    },
+    {
+      "path": "seed_20260830/mac2B/causal_trial_curves.csv",
+      "sha256": "fd8be211e6ff3a98a7c3a4463fa746fd462ec293b55b379eb41700e66e2538b8"
+    },
+    {
+      "path": "seed_20260831/mac1A/causal_trial_curves.csv",
+      "sha256": "bf289de94162e6286bee8f2c9c2b9c025c4d1453ff7f2534a4cbb77d7ed9e7fd"
+    },
+    {
+      "path": "seed_20260831/mac1B/causal_trial_curves.csv",
+      "sha256": "695907cfa33aa2410fd63c9b4ef23829c9569e17afa4f99a70f2f5fb1b56a687"
+    },
+    {
+      "path": "seed_20260831/mac2A/causal_trial_curves.csv",
+      "sha256": "9e20982660104622bdd38807dec3a1d2c80008b33e8a4df72e2941316fc6464e"
+    },
+    {
+      "path": "seed_20260831/mac2B/causal_trial_curves.csv",
+      "sha256": "dfa837093fa00db7ea833bf9c6bd7604143667c8d545691a82af027a90562e86"
+    },
+    {
+      "path": "seed_20260832/mac1A/causal_trial_curves.csv",
+      "sha256": "031404d719f184a1fb7d5a2d027451d1ebe683e3ca956bdb2b227e23eba228a9"
+    },
+    {
+      "path": "seed_20260832/mac1B/causal_trial_curves.csv",
+      "sha256": "9c49067af5dda1ff8159f4e54a462a8333ad0bb99b1a512ad8777ac3d360e445"
+    },
+    {
+      "path": "seed_20260832/mac2A/causal_trial_curves.csv",
+      "sha256": "b8ab0eb5879017df67a2fe822d008a4c979ee982101ddd3d4bcd12b7f1681688"
+    },
+    {
+      "path": "seed_20260832/mac2B/causal_trial_curves.csv",
+      "sha256": "c5596b5ca320dd60af88adbbf14d5ea6ddf782b6531e26d7e04b529e0037d66d"
+    },
+    {
+      "path": "seed_20260833/mac1A/causal_trial_curves.csv",
+      "sha256": "ddba95455b18ffdbc6490dd917a1cd0969220ac3c9bf1afb244b8f113f78e8aa"
+    },
+    {
+      "path": "seed_20260833/mac1B/causal_trial_curves.csv",
+      "sha256": "776d06cc33bbd183bcd662810028ff0f671724c9d1ece9b25a2c69777fc241b4"
+    },
+    {
+      "path": "seed_20260833/mac2A/causal_trial_curves.csv",
+      "sha256": "2fc6e9be65a6589135f7a3bb9af0cd67089362e283561054f1a61c2a8d9cb3ab"
+    },
+    {
+      "path": "seed_20260833/mac2B/causal_trial_curves.csv",
+      "sha256": "953295de770ef7e590e403389648375e8f5e2560b6139400a86b5123eb53faf9"
+    }
+  ],
+  "minimum_episodes_per_network_trial": 10,
+  "aggregation": "equal network means of saved delta D; no smoothing or imputation; no significance inference",
+  "script_sha256": "0db198379c1e7ee95b89035732aad0af3076c44b09204e46be7af3b3dc62ceeb"
+}

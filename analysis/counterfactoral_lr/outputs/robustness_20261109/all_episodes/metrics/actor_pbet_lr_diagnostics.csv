@@ -1,0 +1,15 @@
+diagnostic,value
+denom_eps,0.01
+valid_fraction,0.9999968487394958
+p_min,0.013575635850429535
+p_max,0.9902358651161194
+alpha_pos_median,0.0733436188462244
+alpha_neg_median,0.06453370554790726
+alpha_pos_p01,-0.02208557059105813
+alpha_pos_p99,0.4757444804135483
+alpha_neg_p01,-0.031933707960222255
+alpha_neg_p99,0.41546261380015836
+max_abs_actor_disk_error,2.980194091506405e-08
+max_abs_replay_hidden_error,0.0
+max_abs_replay_p_error,2.980194091506405e-08
+max_abs_G_identity_error,5.551115123125783e-17

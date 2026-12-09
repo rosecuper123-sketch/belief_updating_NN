@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-09",
+  "base_commit": "8d7cc01445264667a3c756ce894d1de8a106ffdb",
+  "payload_files": 120,
+  "payload_bytes": 39983558,
+  "checks": {
+    "csv_structure": "All selected CSV files parsed with quoted-field handling and equal column counts",
+    "json_syntax": "All selected JSON files parse",
+    "source_bytes": "All copied files SHA256 checked against local source immediately before publication",
+    "formal_behavior_cells": 120,
+    "behavior_aggregation": {
+      "source_files": 120,
+      "source_rows": 2880000,
+      "episodes_per_cell": 200,
+      "output_rows": 14400
+    },
+    "fit_inputs": {
+      "matched_rows": 14400,
+      "checks": "choice=action, reward=outcome, p0=cue, keyed by sampling manifest network/group/episode/subject/trial"
+    },
+    "m3_learning_rate_posterior": {
+      "mac1A": {
+        "posteriorRows": 25579,
+        "missingLearningRateVariables": 0
+      },
+      "mac1B": {
+        "posteriorRows": 25579,
+        "missingLearningRateVariables": 0
+      },
+      "mac2A": {
+        "posteriorRows": 25579,
+        "missingLearningRateVariables": 0
+      },
+      "mac2B": {
+        "posteriorRows": 25579,
+        "missingLearningRateVariables": 0
+      }
+    },
+    "dynamic_source_code": "Published Python and Stan source bytes equal selected local package source; documentation updated separately",
+    "existing_validation_bundle": "All local CSV and JSON <=5 MiB match remote blobs; no additions needed",
+    "counterfactual": "Four main tables byte-identical to heldout robustness snapshot",
+    "gzip": {
+      "file": "analysis/counterfactoral_lr/outputs/robustness_20261109/all_episodes/metrics/actor_pbet_lr_seed_trial.csv.gz",
+      "roundtrip": "decompressed bytes equal original CSV",
+      "source_sha256": "c970bc7576f43478263f34525735d0c76f152e284b8d3bebea4dbd601be3c0f3"
+    }
+  },
+  "limitations": [
+    "No MCMC, LOO, decoding or perturbation rerun",
+    "Joint posterior draws, raw trial/hidden-state archive and large intermediate caches not included",
+    "Orthogonal raw episode cell data not found locally; aggregate tables only",
+    "New direction comparisons excluded by user",
+    "Historical fit_summary clean labels preserved; current validation inclusion criterion is documented in validation test README"
+  ]
+}

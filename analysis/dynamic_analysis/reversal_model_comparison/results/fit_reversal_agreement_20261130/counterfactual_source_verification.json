@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "cells": 120,
+  "transitions": 14280,
+  "branches": 28560,
+  "all_saved_crossings_reproduced": true,
+  "max_replay_logit_error": 4.76837158203125e-07,
+  "max_saved_curve_error": 9.8879238130678e-17,
+  "script_sha256": "5d92fe4be75c87a2a64f32b118cf14c2133fbec95c4f0287a7bd0a1c5faf5afc"
+}

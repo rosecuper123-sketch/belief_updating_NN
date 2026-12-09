@@ -1,4 +1,4 @@
-> 本GitHub目录仅含代码。下文提到的 `results/` 表图是原研究的历史输出，本次未上传；按所列输入运行后生成。
+> 2026-12-09：已补齐 `results/` 下对应版本的 CSV 结果与必要 JSON 来源记录；未上传图像、完整后验抽样及大型状态缓存。文件清单见 [发布清单](../../result_file_manifest.csv)。
 
 # 0．RNN反事实更新与M3.1拟合后验的反转比较
 
@@ -15,4 +15,4 @@ RNN的`cf_same`是与模型拟合部分采用的同一条episode的反事实差�
 
 反转定义为先有正值，随后连续5个有效反馈转移为负；1、3次连续阈值作为敏感性检验。未反转保留缺失，不插值，不用最后trial替代。`paired_crossings.csv`含逐网络事件与缺失状态；`posterior_crossings.csv`分别报告后验样本过零比例与**条件于过零**的时间区间；`agreement_summary.csv`给网络级时点差、状态一致率和误差，不能把8000个后验样本当8000个网络。`paired_curves.csv`是119试次的同episode RNN、模型后验均值及后验负值概率轨迹。
 
-`results/fit_reversal_agreement_20261130/`收录上述小型原结果、两张原图及来源验证记录。原参数后验CSV.GZ、RDS拟合、状态NPZ、每网络的后验过零NPZ留在外部；单靠本目录不能重算这些表。`source/.../fitting_NN/stan/M3.1.stan`与拟合来源索引供方法审阅。评估轨迹已被用于此前探索，本比较不构成独立确认。若后验支持反转而RNN某轨迹不反转，应如实报告不一致。
+`results/fit_reversal_agreement_20261130/`收录上述小型原结果及来源验证记录。原参数后验CSV.GZ、RDS拟合、状态NPZ、每网络的后验过零NPZ留在外部；单靠本目录不能重算这些表。`source/.../fitting_NN/stan/M3.1.stan`与拟合来源索引供方法审阅。评估轨迹已被用于此前探索，本比较不构成独立确认。若后验支持反转而RNN某轨迹不反转，应如实报告不一致。

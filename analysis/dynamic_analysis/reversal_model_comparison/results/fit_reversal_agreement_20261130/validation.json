@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "paired_rows": 360,
+  "curve_rows": 14280,
+  "posterior_rows": 1080,
+  "crossing_draw_files": 120,
+  "all360_masked_unmasked_point_times_equal": true,
+  "vector_crossing_matches_previous": true,
+  "primary_plot_reviewed": true,
+  "export_script_sha256": "3a4cbd47f94f9a48e6e135e2f49b0bb15ac9e91b65946e083f12b1dafe2755f4"
+}

@@ -1,0 +1,63 @@
+{
+  "heldout": {
+    "rows": 856800,
+    "cells": 120,
+    "valid_fraction": 0.9999976657329599,
+    "p_min": 0.0135756358504295,
+    "p_max": 0.9900572896003724,
+    "max_formula_error": {
+      "delta_pos": 3.217912047936977e-16,
+      "delta_neg": 3.217912047936977e-16,
+      "gain": 3.209238430557093e-16,
+      "alpha_pos": 8.902600878712974e-15,
+      "alpha_neg": 6.689093723366568e-15,
+      "asymmetry": 8.885253643953206e-15
+    }
+  },
+  "all_episodes": {
+    "rows": 2856000,
+    "cells": 120,
+    "valid_fraction": 0.9999968487394958,
+    "p_min": 0.0135756358504295,
+    "p_max": 0.9902358651161194,
+    "max_formula_error": {
+      "delta_pos": 3.217912047936977e-16,
+      "delta_neg": 3.217912047936977e-16,
+      "gain": 3.217912047936977e-16,
+      "alpha_pos": 9.568734693488068e-15,
+      "alpha_neg": 6.723788192886104e-15,
+      "asymmetry": 9.568734693488068e-15
+    }
+  },
+  "published_comparison": {
+    "seed_trial": {
+      "rows": 14280,
+      "max_abs_numeric_difference": 0.0
+    },
+    "trial_summary": {
+      "rows": 476,
+      "max_abs_numeric_difference": 0.0
+    },
+    "window_summary": {
+      "rows": 336,
+      "max_abs_numeric_difference": 1.1723955140041653e-12
+    },
+    "denom_sensitivity": {
+      "rows": 144,
+      "max_abs_numeric_difference": 0.0
+    },
+    "diagnostics": {
+      "rows": 14,
+      "max_abs_numeric_difference": 0.0
+    }
+  },
+  "trial_protocol": {
+    "files": 120,
+    "rows": 2880000,
+    "no_bet_rows": 1498963,
+    "max_reward_error": 0.0,
+    "max_previous_field_error": 0.0,
+    "max_token_error": 0.0,
+    "note": "Conflict-only exports contain one 120-feedback-trial round; no-feedback phase is absent."
+  }
+}

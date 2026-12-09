@@ -1,0 +1,20 @@
+{
+  "baseline_features": {
+    "B0": "intercept",
+    "B1": "unpenalized trial fixed effects",
+    "B2": "B1 + previous outcome/action/validity",
+    "B3": "B1 + outcome/action/validity lags1-5",
+    "B4": "B3 + current bet logit",
+    "B5": "B4 + current normalized tokens + reward lags1-5",
+    "B3_tokens": "B3 + current normalized tokens"
+  },
+  "evidence": "pre-feedback log likelihood ratio .5 vs prior; no current outcome",
+  "preprocessing": "within-training trial centering for B1-B5; global centering for B0; scales fit on centered training features",
+  "candidate": "B3+actor-null coefficient, converted to original hidden coordinates; score is hidden-only linear component, not baseline prediction",
+  "response_score": "5 outer grouped training folds; each with 5 inner folds selecting alpha. Standardize each held-out score with that outer training fit mean/std. Evaluation uses full-training fit.",
+  "main_decoding": "120 trials, primary evaluation excludes t=1,21,41,61,81,101; all positions also saved",
+  "main_response": "119 transitions; D masks current p outside [.01,.99]; delta logits use all rows",
+  "response_baseline": "current L, sigmoid(L), action, normalized tokens, (t-1)/119, previous reward, outcome lags1-5 and validity",
+  "interpretation": "linear candidate direction; no proof of independent belief, long memory, nonlinear nuisance exclusion, or causality",
+  "statistics": "network bootstrap10000; 12 two-sided sign tests with BH; supplementary windows descriptive"
+}
